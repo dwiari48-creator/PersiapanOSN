@@ -1,156 +1,387 @@
 <!DOCTYPE html>
-<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#102f4a"><title>OSN Math SMP 2026 | Catatan Belajar & Pembahasan</title>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102f4a">
+<title>OSN Math SMP 2026 | Catatan Belajar &amp; Pembahasan</title>
 <style>
 :root{--navy:#102f4a;--blue:#176b91;--gold:#f0b44b;--ink:#203546;--muted:#647789;--bg:#f3f6f9;--paper:#fff;--line:#e0e7ed;--green:#18794e;--red:#b34a3b;--shadow:0 7px 22px #153a5210}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:95px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Georgia,"Times New Roman",serif}
-header{background:var(--navy);color:white}.head{max-width:1240px;margin:auto;padding:14px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px}.logo{font:900 1rem/1.1 system-ui;letter-spacing:.05em}.logo span{color:var(--gold)}.head small{color:#d6e5ed;font:13px system-ui}
-nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.navin{max-width:1240px;margin:auto;padding:10px 22px;display:flex;gap:10px;align-items:center;justify-content:space-between}.navlinks{display:flex;gap:16px;flex-wrap:wrap;font:600 13px system-ui}.navlinks a{color:var(--navy);text-decoration:none}.navlinks a:hover{color:var(--blue)}.search{width:min(260px,38vw);padding:9px 12px;border:1px solid var(--line);border-radius:8px;font:14px system-ui}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:95px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Georgia,"Times New Roman",serif}
+header{background:var(--navy);color:white}
+.head{max-width:1240px;margin:auto;padding:14px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.logo{font:900 1rem/1.1 system-ui;letter-spacing:.05em}
+.logo span{color:var(--gold)}
+.head small{color:#d6e5ed;font:13px system-ui}
+nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.navin{max-width:1240px;margin:auto;padding:10px 22px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.navlinks{display:flex;gap:16px;flex-wrap:wrap;font:600 13px system-ui}
+.navlinks a{color:var(--navy);text-decoration:none}
+.navlinks a:hover{color:var(--blue)}
+.search{width:min(260px,38vw);padding:9px 12px;border:1px solid var(--line);border-radius:8px;font:14px system-ui}
 .layout{max-width:1240px;margin:24px auto;padding:0 18px;display:grid;grid-template-columns:245px minmax(0,1fr);gap:24px;align-items:start}
 aside{position:sticky;top:72px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:17px;box-shadow:var(--shadow);font:14px system-ui}
-aside h3{margin:0 0 10px;font-size:14px;color:var(--navy)}aside a{display:block;padding:6px 0;color:#476174;text-decoration:none;border-bottom:1px solid #f0f3f5}aside a:hover{color:var(--blue)}
-main{min-width:0}.crumb{font:13px system-ui;color:var(--muted);margin-bottom:12px}.hero{background:linear-gradient(120deg,#102f4a,#176b91);color:white;border-radius:14px;padding:clamp(22px,4vw,38px);box-shadow:var(--shadow)}
-.hero .tag{font:700 11px system-ui;letter-spacing:.12em;color:#ffdb98;text-transform:uppercase}.hero h1{font:800 clamp(27px,4vw,42px)/1.15 system-ui;margin:12px 0}.hero p{max-width:760px;color:#e1edf4;margin:0}
-.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.meta span{border:1px solid #ffffff40;background:#ffffff13;border-radius:99px;padding:5px 10px;font:12px system-ui}
+aside h3{margin:0 0 10px;font-size:14px;color:var(--navy)}
+aside a{display:block;padding:6px 0;color:#476174;text-decoration:none;border-bottom:1px solid #f0f3f5}
+aside a:hover{color:var(--blue)}
+main{min-width:0}
+.crumb{font:13px system-ui;color:var(--muted);margin-bottom:12px}
+.hero{background:linear-gradient(120deg,#102f4a,#176b91);color:white;border-radius:14px;padding:clamp(22px,4vw,38px);box-shadow:var(--shadow)}
+.hero .tag{font:700 11px system-ui;letter-spacing:.12em;color:#ffdb98;text-transform:uppercase}
+.hero h1{font:800 clamp(27px,4vw,42px)/1.15 system-ui;margin:12px 0}
+.hero p{max-width:760px;color:#e1edf4;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.meta span{border:1px solid #ffffff40;background:#ffffff13;border-radius:99px;padding:5px 10px;font:12px system-ui}
 .article{background:white;border:1px solid var(--line);border-radius:12px;padding:clamp(17px,3vw,28px);margin:18px 0;box-shadow:var(--shadow)}
-h2{font:750 24px/1.25 system-ui;color:var(--navy);margin:0 0 12px}h3{font:700 18px system-ui;color:var(--navy);margin:20px 0 8px}
-p{margin:10px 0}.callout{background:#eef6fa;border-left:4px solid var(--blue);padding:13px 16px;border-radius:0 8px 8px 0;margin:14px 0}.callout.gold{background:#fff7e8;border-left-color:var(--gold)}
-.topicgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.topic{border:1px solid var(--line);border-radius:10px;padding:14px}.topic b{display:block;color:var(--blue);font:700 14px system-ui}.topic small{color:var(--muted);font:13px system-ui}
-.question{border:1px solid var(--line);border-radius:12px;background:#fff;margin:16px 0;overflow:hidden}.qhead{padding:15px 17px;background:#f7fafc;display:flex;justify-content:space-between;gap:10px;align-items:center;border-bottom:1px solid var(--line)}.qnum{font:800 13px system-ui;color:var(--blue)}.qtopic{font:12px system-ui;color:var(--muted)}.qbody{padding:17px}.qtitle{font:700 18px system-ui;color:var(--navy);margin:0 0 10px}.qtext{white-space:pre-line}
-.math{font-family:"Cambria Math","STIX Two Math","Times New Roman",serif;font-style:italic;letter-spacing:.01em}
-.math{font-size:1.04em;letter-spacing:.01em}.math-frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.05;margin:0 .12em;font-family:"Cambria Math","Times New Roman",serif;font-style:italic}
-.math-frac .num{border-bottom:1px solid currentColor;padding:0 .18em .08em}
-.math-frac .den{padding:.08em .18em 0}
-.opt .math{font-size:1.08em}.solution .math,.qfeedback .math{font-family:'Cambria Math','STIX Two Math','Times New Roman',serif}
-.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0}.opt{padding:10px 12px;text-align:left;background:white;border:1px solid var(--line);border-radius:8px;color:var(--ink);font:15px Georgia;cursor:pointer}.opt:hover{border-color:var(--blue);background:#f2f8fb}.opt.correct{border-color:var(--green);background:#edf8f2}.opt.wrong{border-color:var(--red);background:#fff1ef}
-button{font:600 13px system-ui;cursor:pointer}.btn{background:var(--blue);border:0;border-radius:8px;color:white;padding:10px 14px}.btn.light{background:#eaf1f5;color:var(--navy)}.btn.gold{background:var(--gold);color:#402e0c}
-.solution{border-top:1px solid var(--line);padding:14px 17px;background:#fbfcfd}.solution summary{font:700 14px system-ui;color:var(--blue);cursor:pointer}.solution p{margin:12px 0 0}.hint{margin-top:12px;background:#fff7e8;border:1px dashed #e3b45e;border-radius:8px;padding:11px 13px}
-.quizpanel{background:#f5f9fc;border:1px solid var(--line);border-radius:12px;padding:18px}.quizmeta{font:13px system-ui;color:var(--muted)}.qfeedback{display:none;margin-top:12px;padding:13px;border-radius:8px}.qfeedback.show{display:block}.qfeedback.good{background:#edf8f2;color:#155d3b}.qfeedback.try{background:#fff5e8;color:#72480c}.quizcontrols{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+h2{font:750 24px/1.25 system-ui;color:var(--navy);margin:0 0 12px}
+h3{font:700 18px system-ui;color:var(--navy);margin:20px 0 8px}
+p{margin:10px 0}
+.callout{background:#eef6fa;border-left:4px solid var(--blue);padding:13px 16px;border-radius:0 8px 8px 0;margin:14px 0}
+.callout.gold{background:#fff7e8;border-left-color:var(--gold)}
+.topicgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.topic{border:1px solid var(--line);border-radius:10px;padding:14px}
+.topic b{display:block;color:var(--blue);font:700 14px system-ui}
+.topic small{color:var(--muted);font:13px system-ui}
+.question{border:1px solid var(--line);border-radius:12px;background:#fff;margin:16px 0;overflow:hidden}
+.qhead{padding:15px 17px;background:#f7fafc;display:flex;justify-content:space-between;gap:10px;align-items:center;border-bottom:1px solid var(--line)}
+.qnum{font:800 13px system-ui;color:var(--blue)}
+.qtopic{font:12px system-ui;color:var(--muted)}
+.qbody{padding:17px}
+.qtitle{font:700 18px system-ui;color:var(--navy);margin:0 0 10px}
+.qtext{line-height:1.8}
+
+/* MathJax Typography & Responsive Display Math */
+mjx-container[jax="CHTML"][display="true"]{
+  overflow-x:auto;
+  overflow-y:hidden;
+  max-width:100%;
+  margin:0.85em 0 !important;
+  padding:4px 2px;
+  -webkit-overflow-scrolling:touch;
+}
+mjx-container[jax="CHTML"]{
+  font-size:1.05em !important;
+}
+.qhead mjx-container[jax="CHTML"]{
+  font-size:1em !important;
+}
+
+.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
+.opt{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:11px 14px;
+  text-align:left;
+  background:white;
+  border:1px solid var(--line);
+  border-radius:8px;
+  color:var(--ink);
+  font:15px/1.4 Georgia,"Times New Roman",serif;
+  cursor:pointer;
+  overflow-x:auto;
+  transition:border-color .15s ease, background-color .15s ease;
+}
+.opt-label{
+  font:700 14px system-ui;
+  color:var(--navy);
+  flex-shrink:0;
+}
+.opt:hover{border-color:var(--blue);background:#f2f8fb}
+.opt.correct{border-color:var(--green);background:#edf8f2}
+.opt.wrong{border-color:var(--red);background:#fff1ef}
+button{font:600 13px system-ui;cursor:pointer}
+.btn{background:var(--blue);border:0;border-radius:8px;color:white;padding:10px 14px}
+.btn.light{background:#eaf1f5;color:var(--navy)}
+.btn.gold{background:var(--gold);color:#402e0c}
+.solution{border-top:1px solid var(--line);padding:14px 17px;background:#fbfcfd}
+.solution summary{font:700 14px system-ui;color:var(--blue);cursor:pointer}
+.solution p{margin:12px 0 0;line-height:1.8}
+.hint{margin-top:12px;background:#fff7e8;border:1px dashed #e3b45e;border-radius:8px;padding:11px 13px;line-height:1.7}
+.quizpanel{background:#f5f9fc;border:1px solid var(--line);border-radius:12px;padding:18px}
+.quizmeta{font:13px system-ui;color:var(--muted)}
+.qfeedback{display:none;margin-top:12px;padding:13px;border-radius:8px;line-height:1.75}
+.qfeedback.show{display:block}
+.qfeedback.good{background:#edf8f2;color:#155d3b}
+.qfeedback.try{background:#fff5e8;color:#72480c}
+.quizcontrols{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 footer{text-align:center;color:var(--muted);font:12px system-ui;padding:30px}
 @media(max-width:850px){.layout{grid-template-columns:1fr}.layout aside{position:static;display:none}.navin{flex-wrap:wrap}.navlinks{order:2;width:100%}.search{width:100%}}
 @media(max-width:560px){.head{padding:12px 15px}.head small{display:none}.layout{padding:0 10px;margin:14px auto}.options,.topicgrid{grid-template-columns:1fr}.qhead{align-items:flex-start;flex-direction:column}.article{padding:15px}.hero{border-radius:10px}.navlinks{gap:11px}}
 </style>
 <script>
 window.MathJax = {
-  tex: { inlineMath: [['\\(','\\)']], displayMath: [['\\[','\\]']], processEscapes: true },
-  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] },
-  chtml: { scale: 1.08, matchFontHeight: false }
+  tex: {
+    inlineMath: [['\\(', '\\)']],
+    displayMath: [['\\[', '\\]']],
+    processEscapes: true,
+    packages: {'[+]': ['ams']}
+  },
+  options: {
+    skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+  },
+  chtml: {
+    scale: 1.06,
+    matchFontHeight: false
+  }
 };
 </script>
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
-
-</head><body>
+</head>
+<body>
 <header><div class="head"><div class="logo">CATATAN <span>OLIMPIADE</span></div><small>Matematika SMP · Persiapan OSN Tingkat Kota 2026</small></div></header>
-<nav><div class="navin"><div class="navlinks"><a href="#beranda">Beranda</a><a href="#materi">Strategi</a><a href="#banksoal">Soal & Pembahasan</a><a href="#latihan">Latihan Interaktif</a></div><input class="search" id="search" placeholder="Cari nomor / topik soal..." aria-label="Cari soal"></div></nav>
+<nav><div class="navin"><div class="navlinks"><a href="#beranda">Beranda</a><a href="#materi">Strategi</a><a href="#banksoal">Soal &amp; Pembahasan</a><a href="#latihan">Latihan Interaktif</a></div><input class="search" id="search" placeholder="Cari nomor / topik soal..." aria-label="Cari soal"></div></nav>
 <div class="layout">
-<aside><h3>DAFTAR ISI</h3><a href="#beranda">Pengantar</a><a href="#materi">Peta topik & strategi</a><a href="#banksoal">25 Soal dan pembahasan</a><a href="#latihan">Tes formatif</a><a href="#referensi">Sumber</a><div class="callout gold" style="font-size:12px">Saran: kerjakan mandiri dahulu, baru buka pembahasan.</div></aside>
+<aside>
+  <h3>DAFTAR ISI</h3>
+  <a href="#beranda">Pengantar</a>
+  <a href="#materi">Peta topik &amp; strategi</a>
+  <a href="#banksoal">25 Soal dan pembahasan</a>
+  <a href="#latihan">Tes formatif</a>
+  <a href="#referensi">Sumber</a>
+  <div class="callout gold" style="font-size:12px">Saran: kerjakan mandiri dahulu, baru buka pembahasan.</div>
+</aside>
 <main>
-<section id="beranda" class="hero"><div class="tag">Modul belajar · OSN matematika SMP</div><h1>Soal dan Pembahasan<br>Olimpiade Sains Tingkat Kota 2026</h1><p>Belajar dengan pola artikel: baca gagasan inti, amati strategi penyelesaian, kerjakan soal, lalu periksa pemahaman melalui latihan formatif. Setiap pembahasan dilengkapi petunjuk saat kamu mengalami kebuntuan.</p><div class="meta"><span>25 soal dari dokumen sumber</span><span>Pembahasan bertahap</span><span>Latihan adaptif sederhana</span></div></section>
-<section class="article"><h2>Bagaimana menggunakan halaman ini?</h2><p>Jangan langsung membaca solusi. Cobalah memahami informasi yang diketahui, menuliskan apa yang ditanyakan, lalu memilih ide matematika yang mungkin digunakan. Jika belum berhasil, buka petunjuk (scaffolding) dan lanjutkan ke pembahasan.</p><div class="callout"><b>Strategi pemecahan masalah:</b> pahami konteks → representasikan informasi → cari pola/struktur → lakukan perhitungan → periksa kewajaran hasil.</div></section>
-<section id="materi" class="article"><h2>Peta topik dalam paket OSK 2026</h2><p>Soal dalam dokumen mencakup beberapa cabang penalaran. Gunakan peta ini untuk memilih strategi awal.</p><div class="topicgrid">
-<div class="topic"><b>Aljabar & fungsi</b><small>Faktorisasi, substitusi, simetri, deret teleskopik.</small></div><div class="topic"><b>Teori bilangan</b><small>FPB-KPK, modulo, faktor prima, Fibonacci, basis bilangan.</small></div><div class="topic"><b>Geometri</b><small>Kesebangunan, lingkaran, Pythagoras, lipatan, geometri koordinat.</small></div><div class="topic"><b>Kombinatorika & peluang</b><small>Pemilihan pasangan, pewarnaan, pencacahan, peluang diskret-kontinu.</small></div><div class="topic"><b>Pola & barisan</b><small>Pengelompokan suku, jumlah bertingkat, posisi suku tertentu.</small></div><div class="topic"><b>Statistika & optimasi</b><small>Rata-rata, jangkauan, nilai minimum-maksimum.</small></div></div>
-<h3>Checklist sebelum mulai</h3><ol><li>Apakah saya sudah mencatat semua data penting?</li><li>Apakah ada bentuk yang dapat difaktorkan atau disederhanakan?</li><li>Apakah soal dapat dibuat tabel, gambar, diagram, atau kasus?</li><li>Apakah hasil akhir memenuhi semua syarat soal?</li></ol></section>
-<section id="banksoal" class="article"><h2>Bank Soal dan Pembahasan OSK SMP 2026</h2><p>Semua soal berikut diringkas/ditata ulang dari PDF yang dilampirkan. Pilih jawaban untuk mengecek, atau buka bagian “Lihat pembahasan” untuk mempelajari alur solusi.</p><div id="questionList"></div></section>
-<section id="latihan" class="article"><h2>Latihan interaktif: cek strategi berpikirmu</h2><p>Latihan ini mengambil beberapa soal dari paket sumber yang memiliki kunci yang terbaca konsisten. Nilai bukan tujuan utama; gunakan umpan balik untuk menemukan langkah yang perlu diperbaiki.</p><div class="quizpanel"><div class="quizmeta" id="quizMeta">Soal 1</div><h3 id="quizTitle" style="margin-top:8px"> </h3><p id="quizText"></p><div class="options" id="quizOptions"></div><div class="qfeedback" id="quizFeedback"></div><div class="quizcontrols"><button class="btn light" id="hintButton">Tampilkan petunjuk</button><button class="btn" id="nextButton" disabled>Soal berikutnya →</button><button class="btn gold" id="restartButton">Ulangi latihan</button></div></div><div id="quizResult" class="callout" style="display:none"></div></section>
-<section id="referensi" class="article"><h2>Sumber dan catatan editorial</h2><p>Materi soal dan garis besar solusi merujuk pada dokumen <i>Soal dan Solusi Olimpiade Sains Tingkat Kota 2026 – Bidang Matematika SMP</i>, Miftah Mathematics Revolution (MMR), Surabaya, pembaruan 15 Juni 2026.</p><p>Susunan tampilan artikel mengikuti pola umum laman referensi: judul dan pengantar, uraian konsep, daftar soal bernomor, lalu pembahasan alternatif yang dapat dibuka setelah mencoba. Tampilan ini dibuat mandiri dan tidak menyalin kode maupun desain spesifik situs rujukan.</p><div class="callout gold"><b>Catatan verifikasi:</b> Pada soal nomor 23, perhitungan akhir yang tercetak di solusi PDF menghasilkan 144, sedangkan pilihan jawaban yang tercetak hanya 80, 90, 96, dan 120. Karena tidak konsisten, soal ini tidak diberi kunci otomatis. Untuk soal nomor 3, ekspresi hasil solusi disajikan sesuai baris hasil perhitungan PDF; cocokkan kembali dengan naskah visual aslinya sebelum digunakan sebagai kunci resmi.</div></section>
-</main></div>
+<section id="beranda" class="hero">
+  <div class="tag">Modul belajar · OSN matematika SMP</div>
+  <h1>Soal dan Pembahasan<br>Olimpiade Sains Tingkat Kota 2026</h1>
+  <p>Belajar dengan pola artikel: baca gagasan inti, amati strategi penyelesaian, kerjakan soal, lalu periksa pemahaman melalui latihan formatif. Setiap pembahasan dilengkapi petunjuk saat kamu mengalami kebuntuan.</p>
+  <div class="meta"><span>25 soal dari dokumen sumber</span><span>Notasi LaTeX &amp; MathJax v3</span><span>Pembahasan bertahap</span><span>Latihan adaptif sederhana</span></div>
+</section>
+
+<section class="article">
+  <h2>Bagaimana menggunakan halaman ini?</h2>
+  <p>Jangan langsung membaca solusi. Cobalah memahami informasi yang diketahui, menuliskan apa yang ditanyakan, lalu memilih ide matematika yang mungkin digunakan. Jika belum berhasil, buka petunjuk (scaffolding) dan lanjutkan ke pembahasan.</p>
+  <div class="callout"><b>Strategi pemecahan masalah:</b> pahami konteks → representasikan informasi → cari pola/struktur → lakukan perhitungan → periksa kewajaran hasil.</div>
+</section>
+
+<section id="materi" class="article">
+  <h2>Peta topik dalam paket OSK 2026</h2>
+  <p>Soal dalam dokumen mencakup beberapa cabang penalaran. Gunakan peta ini untuk memilih strategi awal.</p>
+  <div class="topicgrid">
+    <div class="topic"><b>Aljabar &amp; fungsi</b><small>Faktorisasi, substitusi, simetri, deret teleskopik.</small></div>
+    <div class="topic"><b>Teori bilangan</b><small>FPB-KPK, modulo, faktor prima, Fibonacci, basis bilangan.</small></div>
+    <div class="topic"><b>Geometri</b><small>Kesebangunan, lingkaran, Pythagoras, lipatan, geometri koordinat.</small></div>
+    <div class="topic"><b>Kombinatorika &amp; peluang</b><small>Pemilihan pasangan, pewarnaan, pencacahan, peluang diskret-kontinu.</small></div>
+    <div class="topic"><b>Pola &amp; barisan</b><small>Pengelompokan suku, jumlah bertingkat, posisi suku tertentu.</small></div>
+    <div class="topic"><b>Statistika &amp; optimasi</b><small>Rata-rata, jangkauan, nilai minimum-maksimum.</small></div>
+  </div>
+  <h3>Checklist sebelum mulai</h3>
+  <ol>
+    <li>Apakah saya sudah mencatat semua data penting?</li>
+    <li>Apakah ada bentuk yang dapat difaktorkan atau disederhanakan?</li>
+    <li>Apakah soal dapat dibuat tabel, gambar, diagram, atau kasus?</li>
+    <li>Apakah hasil akhir memenuhi semua syarat soal?</li>
+  </ol>
+</section>
+
+<section id="banksoal" class="article">
+  <h2>Bank Soal dan Pembahasan OSK SMP 2026</h2>
+  <p>Semua soal berikut diringkas/ditata ulang dari PDF yang dilampirkan dengan penulisan matematis bergaya LaTeX. Pilih jawaban untuk mengecek, atau buka bagian “Lihat pembahasan” untuk mempelajari alur solusi.</p>
+  <div id="questionList"></div>
+</section>
+
+<section id="latihan" class="article">
+  <h2>Latihan interaktif: cek strategi berpikirmu</h2>
+  <p>Latihan ini mengambil beberapa soal dari paket sumber yang memiliki kunci yang terbaca konsisten. Nilai bukan tujuan utama; gunakan umpan balik untuk menemukan langkah yang perlu diperbaiki.</p>
+  <div class="quizpanel" id="quizPanel">
+    <div class="quizmeta" id="quizMeta">Soal 1</div>
+    <h3 id="quizTitle" style="margin-top:8px"></h3>
+    <div class="qtext" id="quizText"></div>
+    <div class="options" id="quizOptions"></div>
+    <div class="qfeedback" id="quizFeedback"></div>
+    <div class="quizcontrols">
+      <button class="btn light" id="hintButton">Tampilkan petunjuk</button>
+      <button class="btn" id="nextButton" disabled>Soal berikutnya →</button>
+      <button class="btn gold" id="restartButton">Ulangi latihan</button>
+    </div>
+  </div>
+  <div id="quizResult" class="callout" style="display:none"></div>
+</section>
+
+<section id="referensi" class="article">
+  <h2>Sumber dan catatan editorial</h2>
+  <p>Materi soal dan garis besar solusi merujuk pada dokumen <i>Soal dan Solusi Olimpiade Sains Tingkat Kota 2026 – Bidang Matematika SMP</i>, Miftah Mathematics Revolution (MMR), Surabaya, pembaruan 15 Juni 2026.</p>
+  <p>Susunan tampilan artikel mengikuti pola umum laman referensi: judul dan pengantar, uraian konsep, daftar soal bernomor, lalu pembahasan alternatif yang dapat dibuka setelah mencoba. Tampilan ini dibuat mandiri dan tidak menyalin kode maupun desain spesifik situs rujukan.</p>
+  <div class="callout gold"><b>Catatan verifikasi:</b> Pada soal nomor 23, perhitungan akhir yang tercetak di solusi PDF menghasilkan \(144\), sedangkan pilihan jawaban yang tercetak hanya \(80, 90, 96,\) dan \(120\). Karena tidak konsisten, soal ini tidak diberi kunci otomatis. Untuk soal nomor 3, ekspresi hasil solusi disajikan sesuai baris hasil perhitungan PDF; cocokkan kembali dengan naskah visual aslinya sebelum digunakan sebagai kunci resmi.</div>
+</section>
+</main>
+</div>
+
 <footer>CATATAN OLIMPIADE · Media belajar mandiri Matematika SMP · Dibuat sebagai pendamping pembelajaran OSN</footer>
+
 <script>
-const DATA=[{"n": 1, "topic": "Kombinatorika", "title": "Memilih pasangan berjumlah 21", "q": "Himpunan A berisi 10 bilangan bulat yang dipilih dari 1 sampai 20. Rata-rata anggotanya 10,5 dan terdapat 5 pasangan anggota A yang masing-masing berjumlah 21. Banyak himpunan A yang mungkin adalah …", "opts": ["24", "186", "208", "252"], "ans": 3, "sol": "Dari 1 sampai 20 terdapat 10 pasangan berjumlah 21: (1,20), (2,19), …, (10,11). Jumlah 10 anggota A adalah 10 × 10,5 = 105 = 5 × 21. Jadi A harus memuat 5 pasangan lengkap. Banyak cara memilih 5 pasangan dari 10 pasangan adalah C(10,5) = 252.", "hint": "Pasangkan bilangan terkecil dengan terbesar. Ada berapa pasangan berbeda yang jumlahnya 21?"}, {"n": 2, "topic": "Aljabar & deret", "title": "Jumlah fungsi berbentuk teleskopik", "q": "Didefinisikan f(n) = 4060/(n² + 7n + 12). Tentukan f(1) + f(2) + … + f(2026).", "opts": ["1013", "1015", "1152", "2026"], "ans": 0, "sol": "Faktorkan penyebut: n²+7n+12=(n+3)(n+4). Maka f(n)=4060/[(n+3)(n+4)]=4060(1/(n+3)−1/(n+4)). Saat dijumlahkan, suku-suku tengah saling menghapus (deret teleskopik). Hasilnya 4060(1/4−1/2030)=1013.", "hint": "Faktorkan penyebut terlebih dahulu. Coba uraikan 1/[(n+3)(n+4)] menjadi selisih dua pecahan."}, {"n": 3, "topic": "Geometri", "title": "Luas daerah dan juring lingkaran", "q": "Persegi panjang ABCD berukuran AB=10√3 dan AD=5√3. Lingkaran berjari-jari 10−5√3 memiliki pusat berjarak 5√3 dari A. Tentukan luas bagian persegi panjang yang tidak mungkin berada di daerah lingkaran-lingkaran sesuai konstruksi pada soal.", "opts": ["150−25π", "150−25√3/2−25π(2√3−3)/3", "150−25π(2√3−3)", "150−25√3/2−25π(2√3−3)/2"], "ans": 1, "sol": "Dari uraian solusi pada PDF, luas daerah yang diminta dihitung dengan memecahnya menjadi luas lingkaran, segitiga, persegi panjang, dan mengurangkan juring 60°. Hasil akhirnya adalah 150 − 25√3/2 − 25π(2√3−3)/3.", "hint": "Buat sketsa daerah. Pisahkan menjadi bagian lingkaran, segitiga, persegi panjang, dan juring 60°."}, {"n": 4, "topic": "Aljabar", "title": "Simetri siklik dan hasil kali", "q": "Bilangan real berbeda tak nol a,b,c memenuhi a+1/b = b+1/c = c+1/a. Nilai (abc)² adalah …", "opts": ["0", "1/2", "1", "2"], "ans": 2, "sol": "Dari a+1/b=b+1/c diperoleh (a−b)bc=b−c. Dengan cara siklik: (b−c)ca=c−a dan (c−a)ab=a−b. Kalikan ketiganya. Karena a,b,c berbeda, faktor (a−b)(b−c)(c−a) tidak nol dan dapat dicoret. Diperoleh (abc)²=1.", "hint": "Kurangkan dua persamaan yang berurutan, lalu kalikan ketiga persamaan hasilnya."}, {"n": 5, "topic": "Aljabar", "title": "Substitusi pada persamaan simetris", "q": "Empat bilangan real berbeda a,b,c,d memenuhi (7+4√3)^(x⁴−8)+(7−4√3)^(x⁴−8)=14. Tentukan jumlah (a²−1)/(a²+1)+(b²−1)/(b²+1)+(c²−1)/(c²+1)+(d²−1)/(d²+1), untuk empat akar realnya.", "opts": ["(11−2√7)/3", "(13−2√7)/3", "(11+2√7)/3", "(13+2√7)/3"], "ans": 0, "sol": "Gunakan (7+4√3)(7−4√3)=1. Misalkan t=(7+4√3)^(x⁴−8), maka t+1/t=14 atau t²−14t+1=0. Akar t adalah 7±4√3. Dari dua kasus diperoleh dua nilai x²: 3 dan √7, masing-masing muncul dua kali. Substitusikan ke jumlah yang diminta sehingga hasilnya (11−2√7)/3.", "hint": "Perhatikan bahwa dua bilangan basis saling berkebalikan. Ubah persamaan menjadi bentuk t + 1/t = 14."}, {"n": 6, "topic": "Peluang", "title": "Peluang durasi lampu otomatis", "q": "Lampu mulai menyala secara acak pada salah satu waktu 18.30, 19.00, 19.30, 20.00, 20.30, atau 21.00. Lampu padam pada waktu antara 23.00 sampai 01.00. Peluang durasi menyala memenuhi 4<t<5 jam adalah …", "opts": ["1/2", "1/3", "3/4", "1/5"], "ans": 1, "sol": "Waktu mulai bersifat diskret (enam kemungkinan), sedangkan waktu padam berada pada interval kontinu. Untuk setiap waktu mulai, hitung panjang interval waktu padam yang menghasilkan 4<t<5. Menurut perhitungan pada solusi sumber, total panjang yang memenuhi adalah 1+2+2+2+1=8 satuan, sedangkan total panjang seluruh kemungkinan adalah 6×4=24. Peluang = 8/24 = 1/3.", "hint": "Jangan menghitung luas bidang. Waktu mulai hanya enam titik diskret; bandingkan panjang interval waktu padam yang memenuhi."}, {"n": 7, "topic": "Kombinatorika & peluang", "title": "Pewarnaan petak 4 × 4", "q": "Pada persegi 4×4, setiap petak diwarnai merah atau hitam secara acak. Peluang bahwa setiap baris dan setiap kolom memiliki tepat 2 petak merah adalah p=m/2ⁿ dalam bentuk paling sederhana. Tentukan m+n.", "opts": ["60", "88", "90", "93"], "ans": 0, "sol": "Untuk baris pertama, pilih 2 dari 4 kolom: C(4,2)=6 cara. Setelah posisi merah ditetapkan, pengaturan tiga baris berikutnya dapat dibagi menjadi tiga kasus berdasarkan banyaknya merah yang berada pada kolom yang sama. Solusi sumber memperoleh 1+8+6=15 susunan lanjutan. Banyak susunan yang memenuhi =6×15=90. Total pewarnaan =2¹⁶, sehingga p=90/2¹⁶=45/2¹⁵. Jadi m+n=45+15=60.", "hint": "Tetapkan dulu dua petak merah pada baris pertama. Lalu kelompokkan baris kedua berdasarkan banyak kolom merah yang berimpit."}, {"n": 8, "topic": "Statistika & optimasi", "title": "Jangkauan terbesar setelah rata-rata berubah", "q": "Sepuluh bilangan positif memiliki nilai terkecil 1900 dan rata-rata 2026. Setelah bilangan ke-11 ditambahkan, rata-rata turun 60. Jangkauan terbesar dari 11 bilangan tersebut adalah …", "opts": ["1794", "1894", "1994", "2004"], "ans": 0, "sol": "Jumlah 10 bilangan pertama =10×2026=20260. Rata-rata 11 bilangan menjadi 1966, sehingga jumlah baru =11×1966=21626. Bilangan ke-11 adalah 21626−20260=1366. Agar jangkauan maksimum, sembilan bilangan lainnya dibuat sekecil mungkin, yaitu 1900. Bilangan terbesar =20260−9×1900=3160. Jangkauan =3160−1366=1794.", "hint": "Hitung jumlah awal dan jumlah baru. Temukan bilangan ke-11, lalu maksimalkan bilangan terbesar dengan membuat sembilan bilangan sekecil mungkin."}, {"n": 9, "topic": "Geometri & kesebangunan", "title": "Dua persegi dan segitiga sebangun", "q": "Persegi ABCD dan DEFG memiliki titik sudut sama D. Titik E dan F berada di dalam persegi ABCD. Jika BE=3 cm, tentukan BF/AE.", "opts": ["√2", "√3", "4", "5"], "ans": 0, "sol": "Misalkan ∠ADE=x. Karena kedua bangun adalah persegi, sudut-sudut yang terbentuk memberi ∠BDE=45°−x dan ∠BDF=x. Dengan perbandingan sisi persegi, segitiga BDF sebangun dengan ADE. Maka BF/AE=DF/DE=√2.", "hint": "Gunakan fakta bahwa diagonal persegi membentuk sudut 45°. Cari dua segitiga yang memiliki sudut-sudut sama."}, {"n": 10, "topic": "Geometri analitik & kombinatorika", "title": "Titik kisi pada lingkaran", "q": "Banyak pasangan real (a,b) sehingga sistem x+y=√(2xy+4x+4y−4) dan ax+by=1 memiliki himpunan solusi tidak kosong dan semua solusi (x,y) bilangan bulat adalah …", "opts": ["4", "6", "8", "10"], "ans": 2, "sol": "Dari persamaan pertama, x+y≥0. Kuadratkan kedua ruas: (x−2)²+(y−2)²=4. Titik kisi yang memenuhi adalah (4,2), (2,4), (0,2), dan (2,0). Garis ax+by=1 harus melalui titik-titik kisi tersebut; penghitungan pasangan garis yang memenuhi pada solusi sumber menghasilkan 8 pasangan (a,b).", "hint": "Setelah dikuadratkan, lengkapi kuadrat pada x dan y. Gambar lingkaran berpusat (2,2) berjari-jari 2, lalu cari titik kisi."}, {"n": 11, "topic": "Geometri & Pythagoras", "title": "Dua lingkaran dalam persegi panjang", "q": "Persegi panjang ABCD memiliki AD=36. Lingkaran q berjari-jari 10 menyinggung AD dan CD. Lingkaran p berjari-jari 16 menyinggung AB dan BC. Kedua lingkaran saling menyinggung. Selisih AB dan BC adalah …", "opts": ["10", "14", "16", "24"], "ans": 1, "sol": "Tarik garis melalui pusat-pusat lingkaran yang sejajar sisi persegi panjang. Jarak tegak lurus antara pusat-pusat menghasilkan komponen 10 dan 16; jarak antarpusat 26. Dengan tripel Pythagoras 10–24–26 diperoleh komponen mendatar 24. Maka AB=10+24+16=50, sedangkan BC=36. Selisihnya 14.", "hint": "Hubungkan pusat kedua lingkaran. Jarak antarpusat saat bersinggungan luar adalah jumlah jari-jari, yaitu 26."}, {"n": 12, "topic": "Teori bilangan", "title": "Pasangan dengan KPK dan FPB", "q": "Banyak pasangan bilangan asli berurutan (m,n) yang memenuhi KPK(m,n)+FPB(m,n)=26 adalah …", "opts": ["4", "5", "6", "7"], "ans": 3, "sol": "Misalkan k=FPB(m,n), m=ka, n=kb, dengan FPB(a,b)=1. Karena KPK(m,n)=kab, diperoleh k(ab+1)=26. Nilai k yang mungkin: 1,2,13. Untuk k=1 terdapat 2 pasangan; k=2 terdapat 4 pasangan; k=13 terdapat 1 pasangan. Total 2+4+1=7.", "hint": "Tuliskan m dan n sebagai kelipatan FPB-nya. Gunakan identitas KPK×FPB=m×n."}, {"n": 13, "topic": "Teori bilangan & modulo", "title": "Jumlah tiga kubus berurutan", "q": "Tripel bilangan kubik adalah jumlah pangkat tiga dari tiga bilangan bulat berurutan. Nilai terkecil yang terdiri atas 5 digit dan merupakan kelipatan 10 adalah …", "opts": ["12240", "24120", "42420", "81810"], "ans": 1, "sol": "Periksa jumlah kubus tiga bilangan berurutan menurut sisa modulo 10. Kandidat pertama yang berakhir 0 adalah 9³+10³+11³=3060 (belum lima digit). Berikutnya 19³+20³+21³=24120. Jadi jawabannya 24120.", "hint": "Karena diminta kelipatan 10, fokus pada digit satuan. Uji tiga bilangan berurutan dan gunakan pola modulo 10."}, {"n": 14, "topic": "Barisan Fibonacci & teori bilangan", "title": "Identitas Cassini dan Fibonacci", "q": "Jumlah semua bilangan asli n<200 yang mungkin sehingga ada bilangan asli k,m dengan (n²+1)/(n+k)=k, (n³−k)/(n+k)=m, dan n−k ganjil adalah …", "opts": ["4", "24", "210", "609"], "ans": 2, "sol": "Persamaan pertama setara dengan n²−kn−k²=−1, bentuk yang terkait identitas Cassini pada barisan Fibonacci. Pasangan (n,k) yang memenuhi syarat dan n<200 adalah (3,2), (8,5), (55,34), (144,89). Setelah syarat m bilangan asli diperiksa, nilai n yang memenuhi tetap 3,8,55,144. Jumlahnya 210.", "hint": "Susun ulang persamaan pertama menjadi n²−kn−k²=−1. Kenali pola pasangan suku Fibonacci berurutan."}, {"n": 15, "topic": "Pola bilangan", "title": "Barisan genap berkelompok", "q": "Barisan dibentuk dari kelompok {2,4}, {2,4,6,4}, {2,4,6,8,6,4}, dan seterusnya. Suku ke-2026 adalah …", "opts": ["46", "88", "90", "92"], "ans": 3, "sol": "Banyak suku kelompok berturut-turut adalah 2,4,6,…,2n. Jumlah n kelompok pertama =2+4+…+2n=n(n+1). Karena 44×45=1980 dan 45×46=2070, suku ke-2026 berada pada kelompok ke-45, yaitu urutan ke-46 di kelompok itu. Kelompok ke-45 naik sampai 90, lalu turun; suku ke-46 adalah 92.", "hint": "Jumlahkan banyak suku setiap kelompok: 2+4+…+2n=n(n+1). Tentukan kelompok yang memuat posisi 2026."}, {"n": 16, "topic": "Aljabar & bentuk akar", "title": "Jumlah pecahan teleskopik bentuk akar", "q": "Diketahui A=1/(9+√73)+1/(√73+√65)+1/(√65+√57)+1/(√57+7), dan B=1/(49·57)+1/(57·65)+1/(65·73)+1/(73·81). Hitung (A²√B)⁻¹.", "opts": ["504", "504√2", "126", "126√2"], "ans": 0, "sol": "Rasionalkan setiap suku A dengan sekawannya. Pembilang-pembilangnya saling meniadakan sehingga A=1/4. Untuk B gunakan 1/(ab)=1/(b²−a²)(1/a²−1/b²); suku-sukunya teleskopik dan menghasilkan √B=2/63. Maka A²√B=(1/16)(2/63)=1/504, sehingga kebalikannya 504.", "hint": "Rasionalkan pecahan pada A. Untuk B, cari bentuk selisih 1/49−1/57, 1/57−1/65, dan seterusnya."}, {"n": 17, "topic": "Teori bilangan & basis", "title": "Bilangan dengan satu faktor prima", "q": "Terdapat n bilangan bulat positif berbeda yang jumlahnya 2026. Setiap bilangan hanya memiliki tepat satu faktor prima p. Nilai n adalah …", "opts": ["7", "8", "9", "10"], "ans": 1, "sol": "Setiap bilangan berbentuk pangkat prima p^t dengan eksponen berbeda. Jumlahnya 2026, sehingga p membagi 2026. Faktor prima 2026 adalah 2 dan 1013. p=1013 tidak mungkin; untuk p=2, tulis 2026 dalam basis 2: 2026=11111101010₂. Banyak digit 1 adalah 8, jadi n=8.", "hint": "Bilangan dengan tepat satu faktor prima berbentuk p^t. Karena jumlahnya 2026, p harus membagi 2026. Coba representasi biner."}, {"n": 18, "topic": "Geometri koordinat", "title": "Luas segilima dari pemotongan persegi", "q": "Persegi ABCD memiliki AB sejajar sumbu x dan AD sejajar sumbu y. Diketahui B(10,15) dan D(30,35). Persegi dipotong oleh garis 3x+2y=78. Luas segilima yang terbentuk adalah …", "opts": ["272", "292", "373", "393"], "ans": 2, "sol": "Dari koordinat, panjang sisi persegi 20 sehingga luasnya 400. Garis memotong sisi melalui titik dengan y=15; substitusi ke 3x+2y=78 memberi x=16. Panjang bagian mendatar dari B ke titik potong adalah 6. Dengan kesebangunan segitiga, tinggi segitiga yang terpotong adalah 9. Luas segilima =400−(1/2)(6)(9)=373.", "hint": "Tentukan titik potong garis dengan sisi persegi. Setelah itu hitung luas segitiga kecil yang terpotong."}, {"n": 19, "topic": "Fungsi & modulo", "title": "Digit satuan jumlah fungsi", "q": "Fungsi f:N→N didefinisikan f(n)=0 jika 5 membagi n, dan f(n)=n² jika 5 tidak membagi n. Tentukan digit satuan f(1)+f(2)+…+f(2026).", "opts": ["3", "4", "7", "8"], "ans": 3, "sol": "Kelompokkan n berdasarkan digit satuan dan sisa modulo 4, sebab kuadrat memiliki pola periodik pada digit satuan. Solusi sumber menghitung kontribusi kelompok digit satuan 1,2,3,4/6,7,8,9 secara modulo 10. Total kontribusi akhirnya 3+4+7+6+0+0+8 ≡8 (mod 10).", "hint": "Jangan jumlahkan 2026 suku satu per satu. Gunakan pola digit satuan kuadrat dan kelompokkan menurut sisa modulo 4 serta kelipatan 5."}, {"n": 20, "topic": "Pertidaksamaan", "title": "Rentang nilai x²−y", "q": "Bilangan bulat x dan y memenuhi −6≤x≤4 dan 5≤y≤10. Jika z=x²−y, rentang nilai z adalah …", "opts": ["−46≤z≤11", "−46≤z≤26", "−10≤z≤31", "−10≤z≤46"], "ans": 2, "sol": "Untuk −6≤x≤4, nilai x² berada dari 0 sampai 36. Untuk 5≤y≤10, nilai −y berada dari −10 sampai −5. Jadi nilai terkecil z adalah 0−10=−10 dan terbesar 36−5=31. Rentangnya −10≤z≤31.", "hint": "Cari nilai minimum dan maksimum x² terlebih dahulu. Ingat bahwa kuadrat tidak pernah negatif."}, {"n": 21, "topic": "Peluang & teori bilangan", "title": "Hasil kali tiga bilangan prima", "q": "Sebuah generator menghasilkan bilangan bulat positif 1 sampai 9 secara acak. Mesin dijalankan 3 kali dan hasilnya dikalikan. Peluang hasil kali merupakan bilangan prima adalah …", "opts": ["12/729", "15/729", "18/729", "21/729"], "ans": 0, "sol": "Agar hasil kali tiga bilangan positif menjadi prima, dua bilangan harus 1 dan satu bilangan harus prima. Prima yang tersedia adalah 2,3,5,7. Ada 4 pilihan prima dan 3 posisi untuk menempatkannya, sehingga 12 tripel berurutan. Total hasil =9³=729. Peluang=12/729.", "hint": "Hasil kali hanya prima jika tepat satu faktor merupakan bilangan prima dan dua faktor lainnya 1."}, {"n": 22, "topic": "Kombinatorika", "title": "Jumlah nilai tok-tik semua himpunan bagian", "q": "Untuk setiap himpunan bagian tak kosong dari S={1,2,…,9}, urutkan anggotanya dari terbesar ke terkecil lalu beri tanda − dan + bergantian, dimulai dengan tanda − setelah anggota terbesar. Jumlah nilai tok-tik semua himpunan bagian adalah …", "opts": ["9", "512", "2304", "4678"], "ans": 2, "sol": "Angka 9 selalu menjadi suku positif pada setiap himpunan bagian yang memuatnya. Ada 2⁸ pilihan untuk anggota lain, sehingga kontribusi angka 9 adalah 9×2⁸=2304. Untuk setiap angka 1 sampai 8, kontribusi positif dan negatif saling meniadakan karena keanggotaannya dapat dipasangkan dalam dua kondisi. Jadi total 2304.", "hint": "Pisahkan kontribusi tiap angka. Fokus pada 9 yang selalu bertanda positif; kontribusi angka lain dapat dipasangkan sehingga saling hapus."}, {"n": 23, "topic": "Geometri ruang", "title": "Pemotongan prisma segi enam", "q": "Prisma segi enam beraturan dipotong bidang yang memotong semua rusuk tegaknya. Jika AP=a, BQ=b, CR=c dengan a,b,c anggota {8,15,17}, tentukan nilai maksimum AP+BQ+CR+DS+ET+FU.", "opts": ["80", "90", "96", "120"], "ans": null, "sol": "Dokumen menghitung 6(15−8+17)=144, tetapi hasil tersebut tidak sesuai dengan opsi 80, 90, 96, 120. Karena ada ketidaksesuaian sumber, jawaban tidak dikunci otomatis. Guru/siswa perlu memeriksa naskah asli sebelum menggunakan kunci.", "hint": "Cermati relasi antar-ruas yang berhadapan pada prisma. Tandai bahwa hasil hitung sumber tidak cocok dengan pilihan yang tercetak."}, {"n": 24, "topic": "Geometri & lipatan", "title": "Jarak dua titik pada lipatan kertas", "q": "Kertas persegi panjang ABCD berukuran AB=30 cm dan BC=9 cm dilipat pada garis PQ dengan ∠CPQ=30°. Setelah dilipat, titik C menyentuh sisi AB. Panjang PQ adalah …", "opts": ["9√2 cm", "9√3 cm", "12 cm", "9√5 cm"], "ans": 2, "sol": "Segitiga CQP dan C'QP kongruen karena merupakan hasil lipatan. Sudut-sudutnya membentuk segitiga 30°–60°–90°. Misalkan CQ=C'Q=t, maka QB=9−t. Perbandingan sisi memberi t/(9−t)=2, sehingga t=6. Hipotenusa PQ=2t=12 cm.", "hint": "Lipatan mempertahankan panjang dan sudut. Gunakan segitiga istimewa 30°–60°–90°."}, {"n": 25, "topic": "Geometri & Pythagoras", "title": "Dua lingkaran dan segitiga siku-siku", "q": "Dua lingkaran berpusat B dan A dengan jari-jari lingkaran pertama lebih besar. Titik C memenuhi BC⊥AC, AC=12, BC=16. Dengan konfigurasi titik dan garis seperti pada soal, tentukan BF.", "opts": ["(2/5)√3301", "(2/5)√2801", "(2/5)√2581", "(2/5)√1861"], "ans": 0, "sol": "Dari kesebangunan segitiga DEA dan CBA, diperoleh perbandingan DA/AE=CA/AB=12/20, sehingga DA=18/5. Karena A pusat lingkaran, AF=DA. Dengan menarik FG tegak lurus AB dan menggunakan kesebangunan, solusi sumber memperoleh BG=572/25 dan FG=54/25. Teorema Pythagoras memberi BF=√(BG²+FG²)=(2/5)√3301.", "hint": "Mulai dari segitiga siku-siku ABC untuk menentukan AB. Gunakan kesebangunan pada konfigurasi, lalu Pythagoras."}];
-const QUIZ_IDS=[0, 1, 3, 5, 7, 10, 11, 14, 17, 19, 20, 23, 24];
-const letters=['A','B','C','D'];
-function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+const DATA = [{"n": 1, "topic": "Kombinatorika", "title": "Memilih pasangan berjumlah 21", "q": "Himpunan \\(A\\) berisi \\(10\\) bilangan bulat yang dipilih dari \\(1\\) sampai \\(20\\). Rata-rata anggotanya \\(10{,}5\\) dan terdapat \\(5\\) pasangan anggota \\(A\\) yang masing-masing berjumlah \\(21\\). Banyak himpunan \\(A\\) yang mungkin adalah \\(\\ldots\\)", "opts": ["\\(24\\)", "\\(186\\)", "\\(208\\)", "\\(252\\)"], "ans": 3, "sol": "Dari \\(1\\) sampai \\(20\\) terdapat \\(10\\) pasangan berjumlah \\(21\\), yaitu \\((1,20), (2,19), \\ldots, (10,11)\\). Jumlah \\(10\\) anggota \\(A\\) adalah \\[10 \\times 10{,}5 = 105 = 5 \\times 21.\\] Jadi, \\(A\\) harus memuat \\(5\\) pasangan lengkap. Banyak cara memilih \\(5\\) pasangan dari \\(10\\) pasangan adalah \\[\\binom{10}{5} = 252.\\]", "hint": "Pasangkan bilangan terkecil dengan terbesar, seperti \\((1,20)\\) dan \\((2,19)\\). Ada berapa pasangan berbeda yang jumlahnya \\(21\\)?"}, {"n": 2, "topic": "Aljabar & deret", "title": "Jumlah fungsi berbentuk teleskopik", "q": "Didefinisikan \\[f(n) = \\frac{4060}{n^2 + 7n + 12}.\\] Tentukan nilai dari \\(f(1) + f(2) + \\cdots + f(2026)\\).", "opts": ["\\(1013\\)", "\\(1015\\)", "\\(1152\\)", "\\(2026\\)"], "ans": 0, "sol": "Faktorkan penyebutnya: \\(n^2 + 7n + 12 = (n+3)(n+4)\\). Maka \\[f(n) = \\frac{4060}{(n+3)(n+4)} = 4060\\left(\\frac{1}{n+3} - \\frac{1}{n+4}\\right).\\] Saat dijumlahkan dari \\(n=1\\) hingga \\(n=2026\\), suku-suku tengah saling menghapus (deret teleskopik): \\[f(1) + f(2) + \\cdots + f(2026) = 4060\\left(\\frac{1}{4} - \\frac{1}{2030}\\right) = 1013.\\]", "hint": "Faktorkan penyebut terlebih dahulu. Coba uraikan \\(\\dfrac{1}{(n+3)(n+4)}\\) menjadi selisih dua pecahan."}, {"n": 3, "topic": "Geometri", "title": "Luas daerah dan juring lingkaran", "q": "Persegi panjang \\(ABCD\\) berukuran \\(AB = 10\\sqrt{3}\\) dan \\(AD = 5\\sqrt{3}\\). Lingkaran berjari-jari \\(10 - 5\\sqrt{3}\\) memiliki pusat berjarak \\(5\\sqrt{3}\\) dari \\(A\\). Tentukan luas bagian persegi panjang yang tidak mungkin berada di daerah lingkaran-lingkaran sesuai konstruksi pada soal.", "opts": ["\\(150 - 25\\pi\\)", "\\(150 - \\dfrac{25\\sqrt{3}}{2} - \\dfrac{25\\pi(2\\sqrt{3}-3)}{3}\\)", "\\(150 - 25\\pi(2\\sqrt{3}-3)\\)", "\\(150 - \\dfrac{25\\sqrt{3}}{2} - \\dfrac{25\\pi(2\\sqrt{3}-3)}{2}\\)"], "ans": 1, "sol": "Dari uraian solusi pada PDF, luas daerah yang diminta dihitung dengan memecahnya menjadi luas lingkaran, segitiga, persegi panjang, dan mengurangkan juring \\(60^\\circ\\). Hasil akhirnya adalah \\[150 - \\frac{25\\sqrt{3}}{2} - \\frac{25\\pi(2\\sqrt{3}-3)}{3}.\\]", "hint": "Buat sketsa daerah. Pisahkan menjadi bagian lingkaran, segitiga, persegi panjang, dan juring \\(60^\\circ\\)."}, {"n": 4, "topic": "Aljabar", "title": "Simetri siklik dan hasil kali", "q": "Bilangan real berbeda tak nol \\(a, b, c\\) memenuhi \\[a + \\frac{1}{b} = b + \\frac{1}{c} = c + \\frac{1}{a}.\\] Nilai \\((abc)^2\\) adalah \\(\\ldots\\)", "opts": ["\\(0\\)", "\\(\\dfrac{1}{2}\\)", "\\(1\\)", "\\(2\\)"], "ans": 2, "sol": "Dari \\(a + \\dfrac{1}{b} = b + \\dfrac{1}{c}\\) diperoleh \\((a-b)bc = b-c\\). Dengan cara siklik diperoleh \\((b-c)ca = c-a\\) dan \\((c-a)ab = a-b\\). Kalikan ketiga persamaan tersebut: \\[(a-b)(b-c)(c-a)(abc)^2 = (b-c)(c-a)(a-b).\\] Karena \\(a, b, c\\) berbeda, faktor \\((a-b)(b-c)(c-a) \\ne 0\\) dan dapat dicoret. Diperoleh \\((abc)^2 = 1\\).", "hint": "Kurangkan dua persamaan yang berurutan, lalu kalikan ketiga persamaan hasilnya."}, {"n": 5, "topic": "Aljabar", "title": "Substitusi pada persamaan simetris", "q": "Empat bilangan real berbeda \\(a, b, c, d\\) memenuhi \\[(7+4\\sqrt{3})^{x^4-8} + (7-4\\sqrt{3})^{x^4-8} = 14.\\] Tentukan jumlah \\[\\frac{a^2-1}{a^2+1} + \\frac{b^2-1}{b^2+1} + \\frac{c^2-1}{c^2+1} + \\frac{d^2-1}{d^2+1}\\] untuk empat akar realnya.", "opts": ["\\(\\dfrac{11-2\\sqrt{7}}{3}\\)", "\\(\\dfrac{13-2\\sqrt{7}}{3}\\)", "\\(\\dfrac{11+2\\sqrt{7}}{3}\\)", "\\(\\dfrac{13+2\\sqrt{7}}{3}\\)"], "ans": 0, "sol": "Gunakan identitas \\((7+4\\sqrt{3})(7-4\\sqrt{3}) = 1\\). Misalkan \\(t = (7+4\\sqrt{3})^{x^4-8}\\), maka \\[t + \\frac{1}{t} = 14 \\iff t^2 - 14t + 1 = 0.\\] Akar-akar \\(t\\) adalah \\(7 \\pm 4\\sqrt{3}\\). Dari dua kasus tersebut diperoleh dua nilai \\(x^2\\), yaitu \\(3\\) dan \\(\\sqrt{7}\\), yang masing-masing muncul dua kali. Substitusikan ke jumlah yang diminta sehingga hasilnya \\[\\frac{11-2\\sqrt{7}}{3}.\\]", "hint": "Perhatikan bahwa dua bilangan basis saling berkebalikan. Ubah persamaan menjadi bentuk \\(t + \\dfrac{1}{t} = 14\\)."}, {"n": 6, "topic": "Peluang", "title": "Peluang durasi lampu otomatis", "q": "Lampu mulai menyala secara acak pada salah satu waktu \\(18.30\\), \\(19.00\\), \\(19.30\\), \\(20.00\\), \\(20.30\\), atau \\(21.00\\). Lampu padam pada waktu antara \\(23.00\\) sampai \\(01.00\\). Peluang durasi menyala memenuhi \\(4 < t < 5\\) jam adalah \\(\\ldots\\)", "opts": ["\\(\\dfrac{1}{2}\\)", "\\(\\dfrac{1}{3}\\)", "\\(\\dfrac{3}{4}\\)", "\\(\\dfrac{1}{5}\\)"], "ans": 1, "sol": "Waktu mulai bersifat diskret (enam kemungkinan), sedangkan waktu padam berada pada interval kontinu. Untuk setiap waktu mulai, hitung panjang interval waktu padam yang menghasilkan \\(4 < t < 5\\). Menurut perhitungan pada solusi sumber, total panjang yang memenuhi adalah \\(1 + 2 + 2 + 2 + 1 = 8\\) satuan, sedangkan total panjang seluruh kemungkinan adalah \\(6 \\times 4 = 24\\). Peluangnya: \\[P = \\frac{8}{24} = \\frac{1}{3}.\\]", "hint": "Jangan menghitung luas bidang. Waktu mulai hanya enam titik diskret; bandingkan panjang interval waktu padam yang memenuhi \\(4 < t < 5\\)."}, {"n": 7, "topic": "Kombinatorika & peluang", "title": "Pewarnaan petak \\(4 \\times 4\\)", "q": "Pada persegi \\(4 \\times 4\\), setiap petak diwarnai merah atau hitam secara acak. Peluang bahwa setiap baris dan setiap kolom memiliki tepat \\(2\\) petak merah adalah \\(p = \\dfrac{m}{2^n}\\) dalam bentuk paling sederhana. Tentukan nilai \\(m + n\\).", "opts": ["\\(60\\)", "\\(88\\)", "\\(90\\)", "\\(93\\)"], "ans": 0, "sol": "Untuk baris pertama, pilih \\(2\\) dari \\(4\\) kolom: \\(\\binom{4}{2} = 6\\) cara. Setelah posisi merah ditetapkan, pengaturan tiga baris berikutnya dapat dibagi menjadi tiga kasus berdasarkan banyaknya merah yang berada pada kolom yang sama. Solusi sumber memperoleh \\(1 + 8 + 6 = 15\\) susunan lanjutan. Banyak susunan yang memenuhi adalah \\(6 \\times 15 = 90\\). Total pewarnaan adalah \\(2^{16}\\), sehingga \\[p = \\frac{90}{2^{16}} = \\frac{45}{2^{15}}.\\] Jadi, \\(m + n = 45 + 15 = 60\\).", "hint": "Tetapkan dulu dua petak merah pada baris pertama. Lalu kelompokkan baris kedua berdasarkan banyak kolom merah yang berimpit."}, {"n": 8, "topic": "Statistika & optimasi", "title": "Jangkauan terbesar setelah rata-rata berubah", "q": "Sepuluh bilangan positif memiliki nilai terkecil \\(1900\\) dan rata-rata \\(2026\\). Setelah bilangan ke-\\(11\\) ditambahkan, rata-rata turun \\(60\\). Jangkauan terbesar dari \\(11\\) bilangan tersebut adalah \\(\\ldots\\)", "opts": ["\\(1794\\)", "\\(1894\\)", "\\(1994\\)", "\\(2004\\)"], "ans": 0, "sol": "Jumlah \\(10\\) bilangan pertama \\(= 10 \\times 2026 = 20260\\). Rata-rata \\(11\\) bilangan menjadi \\(1966\\), sehingga jumlah baru \\(= 11 \\times 1966 = 21626\\). Bilangan ke-\\(11\\) adalah \\[21626 - 20260 = 1366.\\] Agar jangkauan maksimum, sembilan bilangan lainnya dibuat sekecil mungkin, yaitu \\(1900\\). Bilangan terbesar \\(= 20260 - 9 \\times 1900 = 3160\\). Jadi, jangkauannya adalah \\[3160 - 1366 = 1794.\\]", "hint": "Hitung jumlah awal dan jumlah baru. Temukan bilangan ke-\\(11\\), lalu maksimalkan bilangan terbesar dengan membuat sembilan bilangan sekecil mungkin."}, {"n": 9, "topic": "Geometri & kesebangunan", "title": "Dua persegi dan segitiga sebangun", "q": "Persegi \\(ABCD\\) dan \\(DEFG\\) memiliki titik sudut sama \\(D\\). Titik \\(E\\) dan \\(F\\) berada di dalam persegi \\(ABCD\\). Jika \\(BE = 3\\text{ cm}\\), tentukan nilai \\(\\dfrac{BF}{AE}\\).", "opts": ["\\(\\sqrt{2}\\)", "\\(\\sqrt{3}\\)", "\\(4\\)", "\\(5\\)"], "ans": 0, "sol": "Misalkan \\(\\angle ADE = x\\). Karena kedua bangun adalah persegi, sudut-sudut yang terbentuk memberi \\(\\angle BDE = 45^\\circ - x\\) dan \\(\\angle BDF = x\\). Dengan perbandingan sisi persegi, segitiga \\(BDF\\) sebangun dengan segitiga \\(ADE\\) (\\(\\triangle BDF \\sim \\triangle ADE\\)). Maka \\[\\frac{BF}{AE} = \\frac{DF}{DE} = \\sqrt{2}.\\]", "hint": "Gunakan fakta bahwa diagonal persegi membentuk sudut \\(45^\\circ\\). Cari dua segitiga yang memiliki sudut-sudut sama."}, {"n": 10, "topic": "Geometri analitik & kombinatorika", "title": "Titik kisi pada lingkaran", "q": "Banyak pasangan real \\((a,b)\\) sehingga sistem \\[x + y = \\sqrt{2xy + 4x + 4y - 4} \\quad \\text{dan} \\quad ax + by = 1\\] memiliki himpunan solusi tidak kosong dan semua solusi \\((x,y)\\) bilangan bulat adalah \\(\\ldots\\)", "opts": ["\\(4\\)", "\\(6\\)", "\\(8\\)", "\\(10\\)"], "ans": 2, "sol": "Dari persamaan pertama, \\(x + y \\ge 0\\). Kuadratkan kedua ruas sehingga diperoleh \\[(x-2)^2 + (y-2)^2 = 4.\\] Titik kisi yang memenuhi adalah \\((4,2)\\), \\((2,4)\\), \\((0,2)\\), dan \\((2,0)\\). Garis \\(ax + by = 1\\) harus melalui titik-titik kisi tersebut; penghitungan pasangan garis yang memenuhi pada solusi sumber menghasilkan \\(8\\) pasangan \\((a,b)\\).", "hint": "Setelah dikuadratkan, lengkapi kuadrat pada \\(x\\) dan \\(y\\). Gambar lingkaran berpusat \\((2,2)\\) berjari-jari \\(2\\), lalu cari titik kisi."}, {"n": 11, "topic": "Geometri & Pythagoras", "title": "Dua lingkaran dalam persegi panjang", "q": "Persegi panjang \\(ABCD\\) memiliki \\(AD = 36\\). Lingkaran \\(q\\) berjari-jari \\(10\\) menyinggung \\(AD\\) dan \\(CD\\). Lingkaran \\(p\\) berjari-jari \\(16\\) menyinggung \\(AB\\) dan \\(BC\\). Kedua lingkaran saling menyinggung. Selisih \\(AB\\) dan \\(BC\\) adalah \\(\\ldots\\)", "opts": ["\\(10\\)", "\\(14\\)", "\\(16\\)", "\\(24\\)"], "ans": 1, "sol": "Tarik garis melalui pusat-pusat lingkaran yang sejajar sisi persegi panjang. Jarak tegak lurus antara pusat-pusat menghasilkan komponen vertikal \\(36 - 10 - 16 = 10\\) dan jarak antarpusat \\(10 + 16 = 26\\). Dengan tripel Pythagoras \\(10\\text{–}24\\text{–}26\\) diperoleh komponen mendatar \\(24\\). Maka \\[AB = 10 + 24 + 16 = 50, \\quad BC = 36.\\] Selisihnya adalah \\(50 - 36 = 14\\).", "hint": "Hubungkan pusat kedua lingkaran. Jarak antarpusat saat bersinggungan luar adalah jumlah jari-jari, yaitu \\(26\\)."}, {"n": 12, "topic": "Teori bilangan", "title": "Pasangan dengan KPK dan FPB", "q": "Banyak pasangan bilangan asli berurutan \\((m,n)\\) yang memenuhi \\[\\operatorname{KPK}(m,n) + \\operatorname{FPB}(m,n) = 26\\] adalah \\(\\ldots\\)", "opts": ["\\(4\\)", "\\(5\\)", "\\(6\\)", "\\(7\\)"], "ans": 3, "sol": "Misalkan \\(k = \\operatorname{FPB}(m,n)\\), \\(m = ka\\), dan \\(n = kb\\) dengan \\(\\operatorname{FPB}(a,b) = 1\\). Karena \\(\\operatorname{KPK}(m,n) = kab\\), diperoleh \\[k(ab + 1) = 26.\\] Nilai \\(k\\) yang mungkin: \\(1, 2, 13\\). Untuk \\(k=1\\) terdapat \\(2\\) pasangan; \\(k=2\\) terdapat \\(4\\) pasangan; \\(k=13\\) terdapat \\(1\\) pasangan. Totalnya \\(2 + 4 + 1 = 7\\).", "hint": "Tuliskan \\(m\\) dan \\(n\\) sebagai kelipatan FPB-nya. Gunakan identitas \\(\\operatorname{KPK}(m,n) \\times \\operatorname{FPB}(m,n) = m \\times n\\)."}, {"n": 13, "topic": "Teori bilangan & modulo", "title": "Jumlah tiga kubus berurutan", "q": "Tripel bilangan kubik adalah jumlah pangkat tiga dari tiga bilangan bulat berurutan. Nilai terkecil yang terdiri atas \\(5\\) digit dan merupakan kelipatan \\(10\\) adalah \\(\\ldots\\)", "opts": ["\\(12240\\)", "\\(24120\\)", "\\(42420\\)", "\\(81810\\)"], "ans": 1, "sol": "Periksa jumlah kubus tiga bilangan berurutan menurut sisa modulo \\(10\\). Kandidat pertama yang berakhir \\(0\\) adalah \\(9^3 + 10^3 + 11^3 = 3060\\) (belum lima digit). Berikutnya: \\[19^3 + 20^3 + 21^3 = 24120.\\] Jadi jawabannya \\(24120\\).", "hint": "Karena diminta kelipatan \\(10\\), fokus pada digit satuan. Uji tiga bilangan berurutan dan gunakan pola modulo \\(10\\)."}, {"n": 14, "topic": "Barisan Fibonacci & teori bilangan", "title": "Identitas Cassini dan Fibonacci", "q": "Jumlah semua bilangan asli \\(n < 200\\) yang mungkin sehingga ada bilangan asli \\(k, m\\) dengan \\[\\frac{n^2 + 1}{n + k} = k, \\qquad \\frac{n^3 - k}{n + k} = m,\\] dan \\(n - k\\) ganjil adalah \\(\\ldots\\)", "opts": ["\\(4\\)", "\\(24\\)", "\\(210\\)", "\\(609\\)"], "ans": 2, "sol": "Persamaan pertama setara dengan \\[n^2 - kn - k^2 = -1,\\] bentuk yang terkait identitas Cassini pada barisan Fibonacci. Pasangan \\((n,k)\\) yang memenuhi syarat dan \\(n < 200\\) adalah \\((3,2)\\), \\((8,5)\\), \\((55,34)\\), dan \\((144,89)\\). Setelah syarat \\(m\\) bilangan asli diperiksa, nilai \\(n\\) yang memenuhi tetap \\(3, 8, 55, 144\\). Jumlahnya \\(3 + 8 + 55 + 144 = 210\\).", "hint": "Susun ulang persamaan pertama menjadi \\(n^2 - kn - k^2 = -1\\). Kenali pola pasangan suku Fibonacci berurutan."}, {"n": 15, "topic": "Pola bilangan", "title": "Barisan genap berkelompok", "q": "Barisan dibentuk dari kelompok \\(\\{2, 4\\}\\), \\(\\{2, 4, 6, 4\\}\\), \\(\\{2, 4, 6, 8, 6, 4\\}\\), dan seterusnya. Suku ke-\\(2026\\) adalah \\(\\ldots\\)", "opts": ["\\(46\\)", "\\(88\\)", "\\(90\\)", "\\(92\\)"], "ans": 3, "sol": "Banyak suku tiap kelompok berturut-turut adalah \\(2, 4, 6, \\ldots, 2n\\). Jumlah \\(n\\) kelompok pertama adalah \\[2 + 4 + \\cdots + 2n = n(n+1).\\] Karena \\(44 \\times 45 = 1980\\) dan \\(45 \\times 46 = 2070\\), suku ke-\\(2026\\) berada pada kelompok ke-\\(45\\), yaitu urutan ke-\\(46\\) di kelompok itu. Kelompok ke-\\(45\\) naik sampai \\(92\\) lalu turun; suku ke-\\(46\\) adalah \\(92\\).", "hint": "Jumlahkan banyak suku setiap kelompok: \\(2 + 4 + \\cdots + 2n = n(n+1)\\). Tentukan kelompok yang memuat posisi \\(2026\\)."}, {"n": 16, "topic": "Aljabar & bentuk akar", "title": "Jumlah pecahan teleskopik bentuk akar", "q": "Diketahui \\[A = \\frac{1}{9+\\sqrt{73}} + \\frac{1}{\\sqrt{73}+\\sqrt{65}} + \\frac{1}{\\sqrt{65}+\\sqrt{57}} + \\frac{1}{\\sqrt{57}+7}\\] dan \\[B = \\frac{1}{49 \\cdot 57} + \\frac{1}{57 \\cdot 65} + \\frac{1}{65 \\cdot 73} + \\frac{1}{73 \\cdot 81}.\\] Hitung nilai \\(\\left(A^2\\sqrt{B}\\right)^{-1}\\).", "opts": ["\\(504\\)", "\\(504\\sqrt{2}\\)", "\\(126\\)", "\\(126\\sqrt{2}\\)"], "ans": 0, "sol": "Rasionalkan setiap suku \\(A\\) dengan sekawannya. Pembilang-pembilangnya saling meniadakan sehingga \\(A = \\dfrac{1}{4}\\). Untuk \\(B\\), gunakan identitas teleskopik \\(\\dfrac{1}{ab} = \\dfrac{1}{b-a}\\left(\\dfrac{1}{a} - \\dfrac{1}{b}\\right)\\) yang menghasilkan \\(\\sqrt{B} = \\dfrac{2}{63}\\). Maka \\[A^2\\sqrt{B} = \\left(\\frac{1}{16}\\right)\\left(\\frac{2}{63}\\right) = \\frac{1}{504},\\] sehingga kebalikannya adalah \\(504\\).", "hint": "Rasionalkan pecahan pada \\(A\\). Untuk \\(B\\), cari bentuk selisih \\(\\dfrac{1}{49} - \\dfrac{1}{57}\\), \\(\\dfrac{1}{57} - \\dfrac{1}{65}\\), dan seterusnya."}, {"n": 17, "topic": "Teori bilangan & basis", "title": "Bilangan dengan satu faktor prima", "q": "Terdapat \\(n\\) bilangan bulat positif berbeda yang jumlahnya \\(2026\\). Setiap bilangan hanya memiliki tepat satu faktor prima \\(p\\). Nilai \\(n\\) adalah \\(\\ldots\\)", "opts": ["\\(7\\)", "\\(8\\)", "\\(9\\)", "\\(10\\)"], "ans": 1, "sol": "Setiap bilangan berbentuk pangkat prima \\(p^t\\) dengan eksponen berbeda. Jumlahnya \\(2026\\), sehingga \\(p\\) membagi \\(2026\\). Faktor prima \\(2026\\) adalah \\(2\\) dan \\(1013\\). Nilai \\(p = 1013\\) tidak mungkin; untuk \\(p = 2\\), tulis \\(2026\\) dalam basis \\(2\\): \\[2026 = 11111101010_2.\\] Banyak digit \\(1\\) adalah \\(8\\), jadi \\(n = 8\\).", "hint": "Bilangan dengan tepat satu faktor prima berbentuk \\(p^t\\). Karena jumlahnya \\(2026\\), \\(p\\) harus membagi \\(2026\\). Coba representasi biner."}, {"n": 18, "topic": "Geometri koordinat", "title": "Luas segilima dari pemotongan persegi", "q": "Persegi \\(ABCD\\) memiliki \\(AB\\) sejajar sumbu-\\(x\\) dan \\(AD\\) sejajar sumbu-\\(y\\). Diketahui \\(B(10,15)\\) dan \\(D(30,35)\\). Persegi dipotong oleh garis \\(3x + 2y = 78\\). Luas segilima yang terbentuk adalah \\(\\ldots\\)", "opts": ["\\(272\\)", "\\(292\\)", "\\(373\\)", "\\(393\\)"], "ans": 2, "sol": "Dari koordinat, panjang sisi persegi \\(20\\) sehingga luasnya \\(400\\). Garis memotong sisi melalui titik dengan \\(y = 15\\); substitusi ke \\(3x + 2y = 78\\) memberi \\(x = 16\\). Panjang bagian mendatar dari \\(B\\) ke titik potong adalah \\(6\\). Dengan kesebangunan segitiga, tinggi segitiga yang terpotong adalah \\(9\\). Luas segilima: \\[400 - \\frac{1}{2}(6)(9) = 373.\\]", "hint": "Tentukan titik potong garis \\(3x + 2y = 78\\) dengan sisi persegi. Setelah itu hitung luas segitiga kecil yang terpotong."}, {"n": 19, "topic": "Fungsi & modulo", "title": "Digit satuan jumlah fungsi", "q": "Fungsi \\(f : \\mathbb{N} \\to \\mathbb{N}\\) didefinisikan \\[f(n) = \\begin{cases} 0, & \\text{jika } 5 \\mid n, \\\\ n^2, & \\text{jika } 5 \\nmid n. \\end{cases}\\] Tentukan digit satuan dari \\(f(1) + f(2) + \\cdots + f(2026)\\).", "opts": ["\\(3\\)", "\\(4\\)", "\\(7\\)", "\\(8\\)"], "ans": 3, "sol": "Kelompokkan \\(n\\) berdasarkan digit satuan dan sisa modulo \\(4\\), sebab kuadrat memiliki pola periodik pada digit satuan. Solusi sumber menghitung kontribusi kelompok digit satuan \\(1, 2, 3, 4/6, 7, 8, 9\\) secara modulo \\(10\\). Total kontribusi akhirnya: \\[3 + 4 + 7 + 6 + 0 + 0 + 8 \\equiv 8 \\pmod{10}.\\]", "hint": "Jangan jumlahkan \\(2026\\) suku satu per satu. Gunakan pola digit satuan kuadrat dan kelompokkan menurut sisa modulo \\(4\\) serta kelipatan \\(5\\)."}, {"n": 20, "topic": "Pertidaksamaan", "title": "Rentang nilai \\(x^2 - y\\)", "q": "Bilangan bulat \\(x\\) dan \\(y\\) memenuhi \\(-6 \\le x \\le 4\\) dan \\(5 \\le y \\le 10\\). Jika \\(z = x^2 - y\\), rentang nilai \\(z\\) adalah \\(\\ldots\\)", "opts": ["\\(-46 \\le z \\le 11\\)", "\\(-46 \\le z \\le 26\\)", "\\(-10 \\le z \\le 31\\)", "\\(-10 \\le z \\le 46\\)"], "ans": 2, "sol": "Untuk \\(-6 \\le x \\le 4\\), nilai \\(x^2\\) berada dari \\(0\\) sampai \\(36\\) (\\(0 \\le x^2 \\le 36\\)). Untuk \\(5 \\le y \\le 10\\), nilai \\(-y\\) berada dari \\(-10\\) sampai \\(-5\\) (\\(-10 \\le -y \\le -5\\)). Jadi nilai terkecil \\(z\\) adalah \\(0 - 10 = -10\\) dan terbesar \\(36 - 5 = 31\\). Rentangnya: \\[-10 \\le z \\le 31.\\]", "hint": "Cari nilai minimum dan maksimum \\(x^2\\) terlebih dahulu. Ingat bahwa kuadrat bilangan real tidak pernah negatif (\\(x^2 \\ge 0\\))."}, {"n": 21, "topic": "Peluang & teori bilangan", "title": "Hasil kali tiga bilangan prima", "q": "Sebuah generator menghasilkan bilangan bulat positif \\(1\\) sampai \\(9\\) secara acak. Mesin dijalankan \\(3\\) kali dan hasilnya dikalikan. Peluang hasil kali merupakan bilangan prima adalah \\(\\ldots\\)", "opts": ["\\(\\dfrac{12}{729}\\)", "\\(\\dfrac{15}{729}\\)", "\\(\\dfrac{18}{729}\\)", "\\(\\dfrac{21}{729}\\)"], "ans": 0, "sol": "Agar hasil kali tiga bilangan positif menjadi prima, dua bilangan harus \\(1\\) dan satu bilangan harus prima. Prima yang tersedia adalah \\(2, 3, 5, 7\\). Ada \\(4\\) pilihan prima dan \\(3\\) posisi untuk menempatkannya, sehingga terdapat \\(12\\) tripel berurutan. Total hasil \\(= 9^3 = 729\\), maka \\[P = \\frac{12}{729}.\\]", "hint": "Hasil kali hanya prima jika tepat satu faktor merupakan bilangan prima dan dua faktor lainnya \\(1\\)."}, {"n": 22, "topic": "Kombinatorika", "title": "Jumlah nilai tok-tik semua himpunan bagian", "q": "Untuk setiap himpunan bagian tak kosong dari \\(S = \\{1, 2, \\ldots, 9\\}\\), urutkan anggotanya dari terbesar ke terkecil lalu beri tanda \\(-\\) dan \\(+\\) bergantian, dimulai dengan tanda \\(-\\) setelah anggota terbesar. Jumlah nilai tok-tik semua himpunan bagian adalah \\(\\ldots\\)", "opts": ["\\(9\\)", "\\(512\\)", "\\(2304\\)", "\\(4678\\)"], "ans": 2, "sol": "Angka \\(9\\) selalu menjadi suku positif pada setiap himpunan bagian yang memuatnya. Ada \\(2^8\\) pilihan untuk anggota lain, sehingga kontribusi angka \\(9\\) adalah \\[9 \\times 2^8 = 2304.\\] Untuk setiap angka \\(1\\) sampai \\(8\\), kontribusi positif dan negatif saling meniadakan karena keanggotaannya dapat dipasangkan dalam dua kondisi. Jadi totalnya \\(2304\\).", "hint": "Pisahkan kontribusi tiap angka. Fokus pada \\(9\\) yang selalu bertanda positif; kontribusi angka lain dapat dipasangkan sehingga saling hapus."}, {"n": 23, "topic": "Geometri ruang", "title": "Pemotongan prisma segi enam", "q": "Prisma segi enam beraturan dipotong bidang yang memotong semua rusuk tegaknya. Jika \\(AP = a\\), \\(BQ = b\\), \\(CR = c\\) dengan \\(a, b, c \\in \\{8, 15, 17\\}\\), tentukan nilai maksimum \\[AP + BQ + CR + DS + ET + FU.\\]", "opts": ["\\(80\\)", "\\(90\\)", "\\(96\\)", "\\(120\\)"], "ans": null, "sol": "Dokumen menghitung \\(6(15 - 8 + 17) = 144\\), tetapi hasil tersebut tidak sesuai dengan opsi \\(80, 90, 96, 120\\). Karena ada ketidaksesuaian sumber, jawaban tidak dikunci otomatis. Guru/siswa perlu memeriksa naskah asli sebelum menggunakan kunci.", "hint": "Cermati relasi antar-ruas yang berhadapan pada prisma. Tandai bahwa hasil hitung sumber tidak cocok dengan pilihan yang tercetak."}, {"n": 24, "topic": "Geometri & lipatan", "title": "Jarak dua titik pada lipatan kertas", "q": "Kertas persegi panjang \\(ABCD\\) berukuran \\(AB = 30\\text{ cm}\\) dan \\(BC = 9\\text{ cm}\\) dilipat pada garis \\(PQ\\) dengan \\(\\angle CPQ = 30^\\circ\\). Setelah dilipat, titik \\(C\\) menyentuh sisi \\(AB\\). Panjang \\(PQ\\) adalah \\(\\ldots\\)", "opts": ["\\(9\\sqrt{2}\\text{ cm}\\)", "\\(9\\sqrt{3}\\text{ cm}\\)", "\\(12\\text{ cm}\\)", "\\(9\\sqrt{5}\\text{ cm}\\)"], "ans": 2, "sol": "Segitiga \\(CQP\\) dan \\(C'QP\\) kongruen karena merupakan hasil lipatan. Sudut-sudutnya membentuk segitiga istimewa \\(30^\\circ\\text{–}60^\\circ\\text{–}90^\\circ\\). Misalkan \\(CQ = C'Q = t\\), maka \\(QB = 9 - t\\). Perbandingan sisi memberi \\[\\frac{t}{9-t} = 2 \\implies t = 6.\\] Hipotenusa \\(PQ = 2t = 12\\text{ cm}\\).", "hint": "Lipatan mempertahankan panjang dan sudut. Gunakan segitiga istimewa \\(30^\\circ\\text{–}60^\\circ\\text{–}90^\\circ\\)."}, {"n": 25, "topic": "Geometri & Pythagoras", "title": "Dua lingkaran dan segitiga siku-siku", "q": "Dua lingkaran berpusat \\(B\\) dan \\(A\\) dengan jari-jari lingkaran pertama lebih besar. Titik \\(C\\) memenuhi \\(BC \\perp AC\\), \\(AC = 12\\), dan \\(BC = 16\\). Dengan konfigurasi titik dan garis seperti pada soal, tentukan \\(BF\\).", "opts": ["\\(\\dfrac{2}{5}\\sqrt{3301}\\)", "\\(\\dfrac{2}{5}\\sqrt{2801}\\)", "\\(\\dfrac{2}{5}\\sqrt{2581}\\)", "\\(\\dfrac{2}{5}\\sqrt{1861}\\)"], "ans": 0, "sol": "Dari kesebangunan \\(\\triangle DEA \\sim \\triangle CBA\\), diperoleh perbandingan \\[\\frac{DA}{AE} = \\frac{CA}{AB} = \\frac{12}{20},\\] sehingga \\(DA = \\dfrac{18}{5}\\). Karena \\(A\\) pusat lingkaran, \\(AF = DA\\). Dengan menarik \\(FG \\perp AB\\) dan menggunakan kesebangunan, solusi sumber memperoleh \\(BG = \\dfrac{572}{25}\\) dan \\(FG = \\dfrac{54}{25}\\). Teorema Pythagoras memberi \\[BF = \\sqrt{BG^2 + FG^2} = \\frac{2}{5}\\sqrt{3301}.\\]", "hint": "Mulai dari segitiga siku-siku \\(ABC\\) untuk menentukan \\(AB\\). Gunakan kesebangunan pada konfigurasi, lalu terapkan teorema Pythagoras."}];
+const QUIZ_IDS = [0, 1, 3, 5, 7, 10, 11, 14, 17, 19, 20, 23, 24];
+const letters = ['A', 'B', 'C', 'D'];
 
-function mathText(value, force=false){
- const B=String.fromCharCode(92);
- let t=esc(value);
- const supers={'²':'^{2}','³':'^{3}','⁴':'^{4}','⁵':'^{5}','⁶':'^{6}','⁷':'^{7}','⁸':'^{8}','⁹':'^{9}','⁰':'^{0}'};
- const tex=x=>x
-   .replace(/[²³⁴⁵⁶⁷⁸⁹⁰]/g,c=>supers[c]||c)
-   .replace(/√\s*\(([^()]+)\)/g,(_,a)=>B+'sqrt{'+a+'}')
-   .replace(/√\s*([0-9A-Za-z]+)/g,(_,a)=>B+'sqrt{'+a+'}')
-   .replace(/×/g,B+'times ')
-   .replace(/·/g,B+'cdot ')
-   .replace(/≤/g,B+'le ')
-   .replace(/≥/g,B+'ge ')
-   .replace(/≠/g,B+'ne ')
-   .replace(/π/g,B+'pi ')
-   .replace(/−/g,'-')
-   .replace(/…/g,B+'ldots ')
-   .replace(/(\d+)\s*\/\s*\(([^()]+)\)/g,(_,a,b)=>B+'frac{'+a+'}{'+b+'}')
-   .replace(/(\d+)\s*\/\s*(\d+)/g,(_,a,b)=>B+'frac{'+a+'}{'+b+'}');
- const wrap=x=>B+'('+tex(x.trim())+B+')';
- if(force) return wrap(t.replace(/&amp;/g,'&'));
- // Functions, equations, inequalities, algebraic relations and coordinate expressions.
- t=t.replace(/\b(?:f\([^()]+\)|[A-Za-z])\s*(?:=|<|>|≤|≥)\s*[^,;.!?]+/g,wrap);
- // Algebraic expressions with variables, powers, roots, fractions or products.
- t=t.replace(/\b(?:[A-Za-z]{1,4}\s*[-+]\s*)?(?:\(?[A-Za-z0-9]+(?:\s*[+\-−]\s*[A-Za-z0-9]+)*\)?)(?:\s*(?:\^?\{?[0-9]+\}?|[²³⁴⁵⁶⁷⁸⁹⁰]))?(?:\s*\/\s*(?:\([^()]+\)|[A-Za-z0-9]+))?/g, m=>{
-   if(!/[A-Za-z√²³⁴⁵⁶⁷⁸⁹⁰]/.test(m) || !/[0-9]/.test(m)) return m;
-   return wrap(m);
- });
- // Standalone common forms such as 10√3, 1/2, 2^16, and numeric products.
- t=t.replace(/\b\d+\s*\/\s*\([^()]+\)/g,wrap)
-  .replace(/\b\d+\s*\/\s*\d+\b/g,wrap)
-  .replace(/\b\d+√(?:\d+|\([^()]+\))/g,wrap)
-  .replace(/\b\d+(?:[²³⁴⁵⁶⁷⁸⁹⁰])\b/g,wrap)
-  .replace(/\b\d+\s*[×·]\s*\d+(?:\s*[+−-]\s*\d+)?/g,wrap);
- return t;
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
-function typesetMath(target){
- const run=()=>{if(window.MathJax && MathJax.typesetPromise){
-   if(target && MathJax.typesetClear) MathJax.typesetClear([target]);
-   MathJax.typesetPromise(target?[target]:undefined).catch(()=>{});
- }};
- if(window.MathJax && MathJax.startup && MathJax.startup.promise) MathJax.startup.promise.then(run).catch(()=>{});
- else window.addEventListener('load',run,{once:true});
+
+function typesetMath(target) {
+  const run = () => {
+    if (window.MathJax && MathJax.typesetPromise) {
+      if (target && MathJax.typesetClear) MathJax.typesetClear([target]);
+      MathJax.typesetPromise(target ? [target] : undefined).catch(() => {});
+    }
+  };
+  if (window.MathJax && MathJax.startup && MathJax.startup.promise) {
+    MathJax.startup.promise.then(run).catch(() => {});
+  } else {
+    window.addEventListener('load', run, { once: true });
+  }
 }
-function renderQuestions(filter=''){
- const root=document.getElementById('questionList');root.innerHTML='';
- const items=DATA.filter(q=>(q.title+' '+q.topic+' '+q.q+' '+q.n).toLowerCase().includes(filter.toLowerCase()));
- items.forEach(q=>{
-  const el=document.createElement('article');el.className='question';el.id='soal-'+q.n;
-  const options=q.opts.map((o,i)=>`<button class="opt" data-i="${i}">${letters[i]}. ${mathText(o,true)}</button>`).join('');
-  el.innerHTML=`<div class="qhead"><span class="qnum">SOAL ${q.n} · ${esc(q.title)}</span><span class="qtopic">${esc(q.topic)}</span></div><div class="qbody"><p class="qtext">${mathText(q.q)}</p><div class="options">${options}</div><div class="qfeedback" aria-live="polite"></div><button class="btn light reveal">Lihat pembahasan</button></div><div class="solution" hidden><details><summary>Pembahasan alternatif dan strategi</summary><p>${mathText(q.sol)}</p><div class="hint"><b>Scaffolding / petunjuk awal:</b> ${mathText(q.hint)}</div></details></div>`;
-  const fb=el.querySelector('.qfeedback');
-  el.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{
-   const i=Number(b.dataset.i);el.querySelectorAll('.opt').forEach(x=>x.classList.remove('correct','wrong'));
-   if(q.ans===null){fb.className='qfeedback show try';fb.textContent='Kunci soal ini perlu diverifikasi karena hasil di solusi sumber tidak sesuai dengan opsi. Buka pembahasan dan periksa catatan editorial.';return;}
-   if(i===q.ans){b.classList.add('correct');fb.className='qfeedback show good';fb.textContent='Tepat. Sekarang buka pembahasan dan pastikan kamu memahami alasan matematisnya.';}
-   else{b.classList.add('wrong');fb.className='qfeedback show try';fb.innerHTML='<b>Belum tepat.</b> Jangan menebak ulang. Petunjuk: '+mathText(q.hint)+' Buka pembahasan setelah mencoba kembali.';}
-  }));
-  el.querySelector('.reveal').addEventListener('click',()=>{const s=el.querySelector('.solution');s.hidden=!s.hidden;});
-  root.appendChild(el);
- });
- if(!items.length)root.innerHTML='<p class="callout">Tidak ada soal yang cocok dengan pencarian.</p>';
- typesetMath(root);
-}document.getElementById('search').addEventListener('input',e=>renderQuestions(e.target.value));
+
+function renderQuestions(filter = '') {
+  const root = document.getElementById('questionList');
+  root.innerHTML = '';
+  const term = filter.trim().toLowerCase();
+  const items = DATA.filter(q =>
+    (q.title + ' ' + q.topic + ' ' + q.q + ' ' + q.n).toLowerCase().includes(term)
+  );
+  items.forEach(q => {
+    const el = document.createElement('article');
+    el.className = 'question';
+    el.id = 'soal-' + q.n;
+    const options = q.opts.map((o, i) =>
+      `<button class="opt" data-i="${i}"><span class="opt-label">${letters[i]}.</span><span>${esc(o)}</span></button>`
+    ).join('');
+    el.innerHTML = `
+      <div class="qhead">
+        <span class="qnum">SOAL ${q.n} · ${esc(q.title)}</span>
+        <span class="qtopic">${esc(q.topic)}</span>
+      </div>
+      <div class="qbody">
+        <div class="qtext">${esc(q.q)}</div>
+        <div class="options">${options}</div>
+        <div class="qfeedback" aria-live="polite"></div>
+        <button class="btn light reveal">Lihat pembahasan</button>
+      </div>
+      <div class="solution" hidden>
+        <details open>
+          <summary>Pembahasan alternatif dan strategi</summary>
+          <p>${esc(q.sol)}</p>
+          <div class="hint"><b>Scaffolding / petunjuk awal:</b> ${esc(q.hint)}</div>
+        </details>
+      </div>`;
+    const fb = el.querySelector('.qfeedback');
+    el.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
+      const i = Number(b.dataset.i);
+      el.querySelectorAll('.opt').forEach(x => x.classList.remove('correct', 'wrong'));
+      if (q.ans === null) {
+        fb.className = 'qfeedback show try';
+        fb.textContent = 'Kunci soal ini perlu diverifikasi karena hasil di solusi sumber tidak sesuai dengan opsi. Buka pembahasan dan periksa catatan editorial.';
+        return;
+      }
+      if (i === q.ans) {
+        b.classList.add('correct');
+        fb.className = 'qfeedback show good';
+        fb.textContent = 'Tepat. Sekarang buka pembahasan dan pastikan kamu memahami alasan matematisnya.';
+      } else {
+        b.classList.add('wrong');
+        fb.className = 'qfeedback show try';
+        fb.innerHTML = '<b>Belum tepat.</b> Jangan menebak ulang. Petunjuk: ' + esc(q.hint) + ' Buka pembahasan setelah mencoba kembali.';
+        typesetMath(fb);
+      }
+    }));
+    el.querySelector('.reveal').addEventListener('click', () => {
+      const s = el.querySelector('.solution');
+      s.hidden = !s.hidden;
+      if (!s.hidden) typesetMath(s);
+    });
+    root.appendChild(el);
+  });
+  if (!items.length) {
+    root.innerHTML = '<p class="callout">Tidak ada soal yang cocok dengan pencarian.</p>';
+  }
+  typesetMath(root);
+}
+
+document.getElementById('search').addEventListener('input', e => renderQuestions(e.target.value));
 renderQuestions();
-typesetMath(document.getElementById('questionList'));
 
-let qi=0,score=0,locked=false,quizDone=false;
-const qset=QUIZ_IDS.map(i=>DATA[i]);
-function renderQuiz(){
- const q=qset[qi];locked=false;document.getElementById('quizMeta').textContent=`Latihan ${qi+1} dari ${qset.length} · Soal sumber nomor ${q.n}`;
- document.getElementById('quizTitle').textContent=q.title;document.getElementById('quizText').innerHTML=mathText(q.q);
- document.getElementById('quizOptions').innerHTML=q.opts.map((o,i)=>`<button class="opt" data-i="${i}">${letters[i]}. ${mathText(o,true)}</button>`).join('');
- const fb=document.getElementById('quizFeedback');fb.className='qfeedback';fb.textContent='';
- document.getElementById('nextButton').disabled=true;document.getElementById('hintButton').disabled=false;
- document.querySelectorAll('#quizOptions .opt').forEach(b=>b.addEventListener('click',()=>answer(Number(b.dataset.i))));
- typesetMath(document.getElementById('quizCard'));
+let qi = 0, score = 0, locked = false;
+const qset = QUIZ_IDS.map(i => DATA[i]);
+
+function renderQuiz() {
+  const q = qset[qi];
+  locked = false;
+  document.getElementById('quizMeta').textContent = `Latihan ${qi + 1} dari ${qset.length} · Soal sumber nomor ${q.n}`;
+  document.getElementById('quizTitle').innerHTML = esc(q.title);
+  document.getElementById('quizText').innerHTML = esc(q.q);
+  document.getElementById('quizOptions').innerHTML = q.opts.map((o, i) =>
+    `<button class="opt" data-i="${i}"><span class="opt-label">${letters[i]}.</span><span>${esc(o)}</span></button>`
+  ).join('');
+  const fb = document.getElementById('quizFeedback');
+  fb.className = 'qfeedback';
+  fb.textContent = '';
+  document.getElementById('nextButton').disabled = true;
+  document.getElementById('hintButton').disabled = false;
+  document.querySelectorAll('#quizOptions .opt').forEach(b =>
+    b.addEventListener('click', () => answer(Number(b.dataset.i)))
+  );
+  typesetMath(document.getElementById('quizPanel'));
 }
-function answer(i){
- if(locked)return;locked=true;const q=qset[qi],fb=document.getElementById('quizFeedback');
- if(q.ans===i){score++;fb.className='qfeedback show good';fb.innerHTML='Benar. '+mathText(q.sol);}
- else{fb.className='qfeedback show try';fb.innerHTML='<b>Belum tepat.</b> '+mathText(q.hint)+'<p>Gunakan petunjuk ini untuk meninjau ide awal, kemudian baca pembahasan lengkap di bank soal.</p>';}
- document.querySelectorAll('#quizOptions .opt').forEach((b,j)=>{if(j===q.ans)b.classList.add('correct');else if(j===i)b.classList.add('wrong');b.disabled=true;});
- typesetMath(fb);
- typesetMath(fb);
- document.getElementById('nextButton').disabled=false;document.getElementById('hintButton').disabled=true;
+
+function answer(i) {
+  if (locked) return;
+  locked = true;
+  const q = qset[qi];
+  const fb = document.getElementById('quizFeedback');
+  if (q.ans === i) {
+    score++;
+    fb.className = 'qfeedback show good';
+    fb.innerHTML = '<b>Benar.</b> ' + esc(q.sol);
+  } else {
+    fb.className = 'qfeedback show try';
+    fb.innerHTML = '<b>Belum tepat.</b> ' + esc(q.hint) + '<p>Gunakan petunjuk ini untuk meninjau ide awal, kemudian baca pembahasan lengkap di bank soal.</p>';
+  }
+  document.querySelectorAll('#quizOptions .opt').forEach((b, j) => {
+    if (j === q.ans) b.classList.add('correct');
+    else if (j === i) b.classList.add('wrong');
+    b.disabled = true;
+  });
+  typesetMath(fb);
+  document.getElementById('nextButton').disabled = false;
+  document.getElementById('hintButton').disabled = true;
 }
-document.getElementById('hintButton').addEventListener('click',()=>{const q=qset[qi],fb=document.getElementById('quizFeedback');fb.className='qfeedback show try';fb.innerHTML='<b>Petunjuk bertahap:</b> '+mathText(q.hint)+'<p>Coba pilih jawaban setelah menemukan langkah awal.</p>'; typesetMath(fb);
- typesetMath(fb);});
-document.getElementById('nextButton').addEventListener('click',()=>{if(qi<qset.length-1){qi++;renderQuiz();}else{document.getElementById('quizResult').style.display='block';document.getElementById('quizResult').innerHTML=`<b>Latihan selesai.</b> Skor kamu ${score} dari ${qset.length}. ${score>=Math.ceil(qset.length*.75)?'Pertahankan kebiasaan memeriksa alasan setiap jawaban.':'Ulangi topik yang belum dikuasai. Baca petunjuk dan pembahasan, lalu kerjakan lagi.'}`;document.getElementById('nextButton').disabled=true; typesetMath(document.getElementById('quizResult'));}});
-document.getElementById('restartButton').addEventListener('click',()=>{qi=0;score=0;document.getElementById('quizResult').style.display='none';renderQuiz();});
+
+document.getElementById('hintButton').addEventListener('click', () => {
+  const q = qset[qi];
+  const fb = document.getElementById('quizFeedback');
+  fb.className = 'qfeedback show try';
+  fb.innerHTML = '<b>Petunjuk bertahap:</b> ' + esc(q.hint) + '<p>Coba pilih jawaban setelah menemukan langkah awal.</p>';
+  typesetMath(fb);
+});
+
+document.getElementById('nextButton').addEventListener('click', () => {
+  if (qi < qset.length - 1) {
+    qi++;
+    renderQuiz();
+  } else {
+    const res = document.getElementById('quizResult');
+    res.style.display = 'block';
+    res.innerHTML = `<b>Latihan selesai.</b> Skor kamu ${score} dari ${qset.length}. ${
+      score >= Math.ceil(qset.length * 0.75)
+        ? 'Pertahankan kebiasaan memeriksa alasan setiap jawaban.'
+        : 'Ulangi topik yang belum dikuasai. Baca petunjuk dan pembahasan, lalu kerjakan lagi.'
+    }`;
+    document.getElementById('nextButton').disabled = true;
+  }
+});
+
+document.getElementById('restartButton').addEventListener('click', () => {
+  qi = 0;
+  score = 0;
+  document.getElementById('quizResult').style.display = 'none';
+  renderQuiz();
+});
+
 renderQuiz();
 typesetMath(document.querySelector('main'));
-</script></body></html>
+</script>
+</body>
+</html>
